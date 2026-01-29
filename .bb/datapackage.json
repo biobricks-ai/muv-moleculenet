@@ -1,0 +1,147 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/muv.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System string representation of the molecule.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018",
+          "required": true
+        },
+        {
+          "name": "mol_id",
+          "titles": "Molecule ID",
+          "dc:description": "Identifier for the molecule.",
+          "datatype": "string",
+          "required": false
+        },
+        {
+          "name": "MUV-466",
+          "titles": "MUV-466",
+          "dc:description": "Bioactivity data for target MUV-466 (S1P1 receptor).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-548",
+          "titles": "MUV-548",
+          "dc:description": "Bioactivity data for target MUV-548 (PKA).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-600",
+          "titles": "MUV-600",
+          "dc:description": "Bioactivity data for target MUV-600 (SF1).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-644",
+          "titles": "MUV-644",
+          "dc:description": "Bioactivity data for target MUV-644 (Rho-Kinase2).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-652",
+          "titles": "MUV-652",
+          "dc:description": "Bioactivity data for target MUV-652 (HIV RT-RNase).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-689",
+          "titles": "MUV-689",
+          "dc:description": "Bioactivity data for target MUV-689 (AchE).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-692",
+          "titles": "MUV-692",
+          "dc:description": "Bioactivity data for target MUV-692 (SF1).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-712",
+          "titles": "MUV-712",
+          "dc:description": "Bioactivity data for target MUV-712 (HSP90).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-713",
+          "titles": "MUV-713",
+          "dc:description": "Bioactivity data for target MUV-713 (ER-alpha-Coactivator).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-733",
+          "titles": "MUV-733",
+          "dc:description": "Bioactivity data for target MUV-733 (FAK).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-737",
+          "titles": "MUV-737",
+          "dc:description": "Bioactivity data for target MUV-737 (ER-alpha-Coactivator).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-810",
+          "titles": "MUV-810",
+          "dc:description": "Bioactivity data for target MUV-810 (PDK1).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-832",
+          "titles": "MUV-832",
+          "dc:description": "Bioactivity data for target MUV-832 (Cathepsin G).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-846",
+          "titles": "MUV-846",
+          "dc:description": "Bioactivity data for target MUV-846 (FXIa).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-852",
+          "titles": "MUV-852",
+          "dc:description": "Bioactivity data for target MUV-852 (FXIIa).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-858",
+          "titles": "MUV-858",
+          "dc:description": "Bioactivity data for target MUV-858 (D1).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "MUV-859",
+          "titles": "MUV-859",
+          "dc:description": "Bioactivity data for target MUV-859 (M1).",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        }
+      ],
+      "primaryKey": "mol_id",
+      "aboutUrl": "http://biobricks.ai/brick/muv-moleculenet/{mol_id}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

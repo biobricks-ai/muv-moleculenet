@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "muv-moleculenet",
+  "schema:description": "The MUV (Maximum Unbiased Validation) dataset is a benchmark dataset for virtual screening, derived from PubChem BioAssay data. It contains 17 challenging targets with approximately 30 actives and 15,000 decoys for each target. The dataset was designed to avoid the bias of artificial enrichment and analogue bias often found in other benchmark sets. Each target is represented by a separate column indicating active/inactive status (or measurement). The dataset includes SMILES strings for molecular structures. It is widely used to evaluate the performance of virtual screening methods, particularly in distinguishing true actives from decoys in a challenging, unbiased setting. The data originates from the work of Rohrer and Baumann (2009).",
+  "schema:keywords": ["virtual screening", "drug discovery", "benchmark", "chemistry", "molecular biology", "MUV", "MoleculeNet"],
+  "dcterms:license": "http://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/muv.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

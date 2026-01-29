@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 33b04d27fed3fd1aa131b069a8ff1772
+      size: 403
+    outs:
+    - path: download/muv.csv.gz
+      hash: md5
+      md5: 9c40bd41310991efd40f4d4868fa3ddf
+      size: 1755511
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/muv.csv.gz
+      hash: md5
+      md5: 9c40bd41310991efd40f4d4868fa3ddf
+      size: 1755511
+    - path: stages/02_build.py
+      hash: md5
+      md5: cf6acbe611e7ed625ba61b08fa0154da
+      size: 1174
+    outs:
+    - path: brick/muv.parquet
+      hash: md5
+      md5: d0474475bb19c7543f3159db69bfb9a7
+      size: 2987560
