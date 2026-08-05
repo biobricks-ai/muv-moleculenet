@@ -1,0 +1,41 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/muv-moleculenet",
+  "dcterms:title": "MUV (Maximum Unbiased Validation) benchmark - MoleculeNet distribution",
+  "dcterms:description": "The MUV benchmark for virtual screening: 17 targets with ~30 actives and ~15000 decoys each, with SMILES, originally constructed by Rohrer and Baumann (2009) from PubChem BioAssay data. This brick downloads the MoleculeNet/DeepChem distribution muv.csv.gz from https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/muv.csv.gz (stages/01_download.py).",
+  "dcterms:license": "https://opensource.org/license/mit",
+  "biobricks:licenseName": "MIT License (MoleculeNet / DeepChem)",
+  "biobricks:licenseClass": "open",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/muv.csv.gz\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/deepchem/deepchem/master/LICENSE",
+      "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction",
+      "confidence": "medium"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude Code). The data is the MoleculeNet MUV benchmark, downloaded from the DeepChem S3 bucket (deepchemdata). DeepChem/MoleculeNet is distributed under the MIT License (open, commercial permitted); the underlying MUV data was derived by Rohrer & Baumann (2009) from PubChem BioAssay, which is US NIH public-domain data. The brick's own .bb/brick.jsonld asserts CC BY 4.0 but gives no source; MIT and CC BY both permit commercial use, so the commercial verdict is robust. HUMAN CHECK: confirm whether MoleculeNet applies MIT specifically to the datasets (vs. only the DeepChem code); if a CC BY notice governs, class becomes attribution (still commercial-permitted).",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/muv.csv.gz",
+      "dcterms:title": "MUV dataset (MoleculeNet / DeepChem)",
+      "dcterms:license": "https://opensource.org/license/mit",
+      "dcat:downloadURL": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/muv.csv.gz"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://pubchem.ncbi.nlm.nih.gov/",
+      "dcterms:title": "PubChem BioAssay (origin of MUV, Rohrer & Baumann 2009)",
+      "dcterms:license": "https://www.usa.gov/government-works",
+      "dcat:landingPage": "https://pubchem.ncbi.nlm.nih.gov/"
+    }
+  ]
+}
